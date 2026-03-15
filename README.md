@@ -1,4 +1,4 @@
 # learning-repo
 this is my first repository
-\n
+<br>
 author:-vinit raj
